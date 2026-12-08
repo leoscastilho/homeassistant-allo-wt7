@@ -351,6 +351,16 @@ class AlloWT7Coordinator(DataUpdateCoordinator):
         except RuntimeError as err:
             raise HomeAssistantError(f"Allo wT7: {err}") from err
 
+    @property
+    def last_picture(self) -> tuple[str, str] | None:
+        """(filename, starttime) of the newest ring picture on the device.
+
+        ``None`` until the doorbell baseline is locked after startup, or when
+        the device listed no picture.
+        """
+        if not self._doorbell_baseline_locked or not self._last_picture_filename:
+            return None
+        return self._last_picture_filename, self._high_water_starttime
     async def async_talk_live(
         self, feed, cancel: threading.Event, on_ready=None
     ) -> None:
