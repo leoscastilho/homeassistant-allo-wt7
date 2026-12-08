@@ -361,6 +361,7 @@ class AlloWT7Coordinator(DataUpdateCoordinator):
         if not self._doorbell_baseline_locked or not self._last_picture_filename:
             return None
         return self._last_picture_filename, self._high_water_starttime
+
     async def async_talk_live(
         self, feed, cancel: threading.Event, on_ready=None
     ) -> None:
