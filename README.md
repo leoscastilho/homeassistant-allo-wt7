@@ -2,15 +2,14 @@
 
 > **Fork note.** This is a personal fork of
 > [fdaneluzzi/homeassistant-allo-wt7](https://github.com/fdaneluzzi/homeassistant-allo-wt7).
-> Its `main` branch is upstream 0.7.0 plus three changes that are proposed
+> Its `main` branch is upstream 0.7.3 plus two changes that are proposed
 > upstream and not merged there yet:
 >
-> - live view keeps working after the idle release
->   ([#28](https://github.com/fdaneluzzi/homeassistant-allo-wt7/pull/28))
-> - live talk from a browser microphone
+> - live talk from a browser microphone, limited to administrators unless an
+>   option allows other users
 >   ([#29](https://github.com/fdaneluzzi/homeassistant-allo-wt7/pull/29))
-> - the last-ring picture survives a restart
->   ([#30](https://github.com/fdaneluzzi/homeassistant-allo-wt7/pull/30))
+> - changing the monitor IP from the UI (Reconfigure)
+>   ([#34](https://github.com/fdaneluzzi/homeassistant-allo-wt7/pull/34))
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
